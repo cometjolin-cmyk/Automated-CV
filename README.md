@@ -48,7 +48,7 @@
 
 ### 步驟二：部署 Google Apps Script
 1. 開啟試算表，點選選單的 **「擴充功能」 -> 「Apps Script」**。
-2. 複製本專案 `src/code.js` 中的完整代碼並貼入編輯器中。
+2. 複製本專案 `gemini-code-1784164067232.js` 中的完整代碼並貼入編輯器中。
 3. 替換程式碼最上方常數區的三個 `ID`：
    ```javascript
    const SPREADSHEET_ID = '你的_GOOGLE_試算表_ID'; 
